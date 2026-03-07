@@ -5,9 +5,9 @@ PROYECTO DE REPLICACIÓN: Brecha de género en los ingresos laborales en Perú
   Autores:  Urquidi, Chalup y Serrate (IDB-TN-2808, noviembre 2023)
   
   Curso:    Laboratorio de Econometría - STATA (Semestre 2026-0)
-  Profesora: Sharon Espinoza
 
-GRUPO B
+
+
 */  
 
 cls
